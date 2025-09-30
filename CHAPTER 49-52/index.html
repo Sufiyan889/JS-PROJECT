@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Form</title>
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ANSWER1 -->
+  <!-- <div class="container">
+    <h2>Signup Form</h2>
+    <form id="signupForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <div class="output" id="output" style="display:none;"></div>
+  </div> -->
+
+   <!-- ANSWER2 -->
+  <!-- <h2>Product Details</h2>
+  <p>
+    This is a short description of the item.
+    <span class="dots">...</span>
+    <span class="more-text">
+      Here is the full detail of the item. It includes all specifications, features,
+      and other information that was initially hidden.
+    </span>
+  </p>
+  <button class="read-more-btn" id="myBtn">Read more</button> -->
+  
+  <!-- ANSWER3 -->
+<h2>Add New Student</h2>
+<form id="addStudentForm">
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="text" id="id" placeholder="Student ID" required>
+    <button type="submit">Add Student</button>
+</form>
+
+<hr>
+
+<h2>Student Records</h2>
+<table id="studentTable">
+    <thead>
+        <tr><th>Name</th><th>ID</th><th>Actions</th></tr>
+    </thead>
+    <tbody>
+        </tbody>
+</table>
+
+<hr>
+
+<div id="editFormContainer" style="display: none;">
+    <h2>Edit Student</h2>
+    <form id="editStudentForm">
+        <input type="hidden" id="editIndex"> <input type="text" id="editName" placeholder="Name" required>
+        <input type="text" id="editId" placeholder="Student ID" required>
+        <button type="submit">Save Changes</button>
+        <button type="button" onclick="cancelEdit()">Cancel</button>
+    </form>
+</div>
+  <!-- Link JS -->
+  <script src="script.js"></script>
+</body>
+</html>
